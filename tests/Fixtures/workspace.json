@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "settings": {
+    "name": "Test User",
+    "calorieTarget": 2800,
+    "proteinTarget": 120,
+    "waterTarget": 2.5,
+    "sleepTarget": 8,
+    "weightTarget": 70,
+    "workoutTarget": 5,
+    "studyTarget": 10
+  },
+  "goals": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "title": "Weight goal",
+      "area": "Sức khỏe",
+      "period": "Năm",
+      "deadline": "2027-06-30",
+      "priority": "Cao",
+      "progress": 45,
+      "milestones": [
+        {
+          "id": "00000000-0000-4000-8000-000000000002",
+          "title": "First milestone",
+          "done": true
+        }
+      ],
+      "history": []
+    }
+  ],
+  "tasks": [
+    {
+      "id": "00000000-0000-4000-8000-000000000003",
+      "title": "Learn Laravel",
+      "area": "Học tập",
+      "date": "2026-12-02",
+      "time": "06:00",
+      "status": "todo",
+      "important": true
+    }
+  ],
+  "habits": [
+    {
+      "id": "00000000-0000-4000-8000-000000000004",
+      "title": "Read",
+      "color": "#73967b",
+      "checks": [
+        "2026-12-01"
+      ]
+    }
+  ],
+  "health": [
+    {
+      "id": "00000000-0000-4000-8000-000000000005",
+      "date": "2026-12-02",
+      "weight": 62,
+      "calories": 0,
+      "protein": 0,
+      "water": 1.5,
+      "sleep": 7.5,
+      "steps": 6000
+    }
+  ],
+  "meals": [
+    {
+      "id": "00000000-0000-4000-8000-000000000019",
+      "date": "2026-12-02",
+      "name": "Lunch",
+      "type": "Bữa trưa",
+      "calories": 800,
+      "protein": 40
+    }
+  ],
+  "exercises": [
+    {
+      "id": "00000000-0000-4000-8000-000000000006",
+      "name": "Leg Press",
+      "muscle": "Chân",
+      "sets": 4,
+      "reps": 12,
+      "weight": 100,
+      "rest": 90
+    }
+  ],
+  "workouts": [
+    {
+      "id": "00000000-0000-4000-8000-000000000007",
+      "date": "2026-12-02",
+      "name": "Lower body",
+      "duration": 55,
+      "exercises": [
+        {
+          "id": "00000000-0000-4000-8000-000000000006",
+          "name": "Leg Press",
+          "muscle": "Chân",
+          "sets": 4,
+          "reps": 12,
+          "weight": 100,
+          "rest": 90
+        }
+      ]
+    }
+  ],
+  "workoutDraft": null,
+  "courses": [
+    {
+      "id": "00000000-0000-4000-8000-000000000008",
+      "title": "Laravel",
+      "category": "Backend",
+      "description": "Practice",
+      "notes": "",
+      "resource": "",
+      "lessons": [
+        {
+          "id": "00000000-0000-4000-8000-000000000009",
+          "title": "Eloquent",
+          "done": false
+        }
+      ]
+    }
+  ],
+  "studySessions": [
+    {
+      "id": "00000000-0000-4000-8000-000000000010",
+      "date": "2026-12-02",
+      "courseId": "00000000-0000-4000-8000-000000000008",
+      "minutes": 60
+    }
+  ],
+  "transactions": [
+    {
+      "id": "00000000-0000-4000-8000-000000000011",
+      "date": "2026-12-02",
+      "name": "Salary",
+      "type": "income",
+      "category": "Lương",
+      "amount": 25000000
+    }
+  ],
+  "budgets": [
+    {
+      "id": "00000000-0000-4000-8000-000000000012",
+      "category": "Gia đình",
+      "amount": 6000000
+    }
+  ],
+  "journals": [
+    {
+      "id": "00000000-0000-4000-8000-000000000013",
+      "date": "2026-12-02",
+      "mood": "Vui vẻ",
+      "wins": "Built LifeOS",
+      "learned": "",
+      "improve": "",
+      "family": "",
+      "tomorrow": ""
+    }
+  ],
+  "savings": [
+    {
+      "id": "00000000-0000-4000-8000-000000000014",
+      "title": "Reserve",
+      "target": 100000000,
+      "deadline": "2027-06-30",
+      "contributions": [
+        {
+          "id": "00000000-0000-4000-8000-000000000015",
+          "date": "2026-12-02",
+          "amount": 1000000
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "00000000-0000-4000-8000-000000000016",
+      "name": "Bank",
+      "type": "Tài khoản ngân hàng",
+      "value": 25000000,
+      "date": "2026-12-02"
+    }
+  ],
+  "workoutSchedules": [
+    {
+      "id": "00000000-0000-4000-8000-000000000017",
+      "title": "Leg day",
+      "weekday": 3,
+      "time": "18:00",
+      "exerciseIds": [
+        "00000000-0000-4000-8000-000000000006"
+      ]
+    }
+  ],
+  "messages": [
+    {
+      "id": "00000000-0000-4000-8000-000000000018",
+      "role": "assistant",
+      "text": "Demo message"
+    }
+  ]
+}
