@@ -69,4 +69,4 @@ RUN mkdir -p \
 
 EXPOSE 80
 
-CMD ["apache2-foreground"]
+CMD ["sh", "-c", "php artisan config:clear && exec apache2-foreground"]
